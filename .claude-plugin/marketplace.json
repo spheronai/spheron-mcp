@@ -1,6 +1,12 @@
 {
   "name": "spheron",
-  "owner": { "name": "Spheron", "email": "info@spheron.network" },
+  "owner": {
+    "name": "Spheron",
+    "email": "info@spheron.network"
+  },
+  "metadata": {
+    "description": "Spheron's hosted MCP server for Claude Code: GPU VMs and the Agent GPU Sandbox."
+  },
   "plugins": [
     {
       "name": "spheron",
