@@ -1,6 +1,6 @@
 {
   "name": "spheron-mcp",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Deploy, check and manage Spheron GPU VMs from Gemini CLI, and run commands and jobs on them with the Agent GPU Sandbox.",
   "mcpServers": {
     "spheron": {
