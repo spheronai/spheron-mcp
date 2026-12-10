@@ -1,7 +1,7 @@
 {
   "name": "spheron",
   "displayName": "Spheron",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Deploy, check and manage Spheron GPU VMs from chat, and run commands and jobs on them with the Agent GPU Sandbox.",
   "author": {
     "name": "Spheron",
@@ -10,7 +10,7 @@
   "homepage": "https://www.spheron.network/features/agent-gpu-sandbox/",
   "repository": "https://github.com/spheronai/spheron-mcp",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
+  "icon": "logo.png",
   "privacyPolicyUrl": "https://www.spheron.network/privacy/",
   "keywords": [
     "gpu",
