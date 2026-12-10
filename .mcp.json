@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spheron": {
+      "type": "http",
+      "url": "https://connect.spheron.ai/mcp"
+    }
+  }
+}
