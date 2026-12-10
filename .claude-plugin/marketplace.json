@@ -1,0 +1,11 @@
+{
+  "name": "spheron",
+  "owner": { "name": "Spheron", "email": "info@spheron.network" },
+  "plugins": [
+    {
+      "name": "spheron",
+      "source": "./",
+      "description": "Deploy, check and manage Spheron GPU VMs from chat, and run commands and jobs on them with the Agent GPU Sandbox."
+    }
+  ]
+}

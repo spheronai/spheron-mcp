@@ -4,6 +4,10 @@
 
 Connect an AI assistant to your [Spheron](https://www.spheron.network/features/agent-gpu-sandbox/) account and deploy, check and manage GPU VMs by asking in chat. Spheron is a GPU cloud marketplace: H100, H200, B200, B300, A100, RTX and other GPUs from several providers, billed per hour in US dollars.
 
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Spheron-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D)
+[![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Spheron-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D&quality=insiders)
+
 This is a hosted, remote MCP server. There is nothing to install or run:
 
 ```
@@ -26,15 +30,21 @@ Every client uses the same URL: `https://connect.spheron.ai/mcp`. After you add 
 
 **Claude** (web, desktop and mobile): Settings > Connectors > Add custom connector. Paste the URL and leave the client ID and secret empty.
 
-**Claude Code**
+**Claude Code**: install the Spheron plugin from this repository. In a Claude Code session (2.1.275 or later):
+
+```
+/plugin install spheron --marketplace spheronai/spheron-mcp
+```
+
+Or add the server on its own:
 
 ```bash
 claude mcp add --transport http spheron https://connect.spheron.ai/mcp
 ```
 
-**ChatGPT**: Settings > Apps and connectors > Advanced, turn on developer mode. Click Create, paste the URL and choose OAuth.
+**ChatGPT** (Plus or higher): open Plugins, click Add > Add custom MCP server, paste the URL and choose OAuth.
 
-**Cursor**: [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ==), or Settings > MCP > Add new MCP server, choose HTTP (streamable) and paste the URL. Or add it to `~/.cursor/mcp.json`:
+**Cursor**: [Add to Cursor](https://cursor.com/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D), or Settings > MCP > Add new MCP server, choose HTTP (streamable) and paste the URL. Or add it to `~/.cursor/mcp.json`:
 
 ```json
 {
@@ -46,7 +56,7 @@ claude mcp add --transport http spheron https://connect.spheron.ai/mcp
 }
 ```
 
-**VS Code**: Command Palette > MCP: Add Server > HTTP, then paste the URL. Or:
+**VS Code**: [Install in VS Code](https://vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D) ([Insiders](https://insiders.vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D&quality=insiders)), or Command Palette > MCP: Add Server > HTTP, then paste the URL. Or:
 
 ```bash
 code --add-mcp '{"name":"spheron","type":"http","url":"https://connect.spheron.ai/mcp"}'
@@ -60,6 +70,12 @@ codex mcp add spheron --url https://connect.spheron.ai/mcp
 
 ```bash
 codex mcp login spheron
+```
+
+**Gemini CLI**: install the Spheron extension from this repository, then sign in when Gemini CLI first uses it:
+
+```bash
+gemini extensions install https://github.com/spheronai/spheron-mcp
 ```
 
 **Cline**: open the MCP Servers panel, choose Configure MCP Servers and add this entry to `cline_mcp_settings.json`:

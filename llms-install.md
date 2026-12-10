@@ -1,6 +1,6 @@
 # Installing the Spheron MCP server
 
-Spheron's MCP server is hosted. Do not clone, build or run anything from this repository: it holds only documentation.
+Spheron's MCP server is hosted. Do not clone, build or run anything from this repository: it holds only documentation and client config files (a Claude Code and Cursor plugin, a Gemini CLI extension) that point at the hosted URL.
 
 1. Add a remote MCP server with:
    - name: `spheron`
