@@ -7,6 +7,7 @@ Connect an AI assistant to your [Spheron](https://www.spheron.network/features/a
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Spheron-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D)
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Spheron-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D&quality=insiders)
+[![Add to LM Studio](https://files.lmstudio.ai/deeplink/mcp-install-dark.svg)](https://lmstudio.ai/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D)
 
 This is a hosted, remote MCP server. There is nothing to install or run:
 
@@ -76,6 +77,18 @@ codex mcp login spheron
 
 ```bash
 gemini extensions install https://github.com/spheronai/spheron-mcp
+```
+
+**LM Studio** (0.3.17 or later): [Add to LM Studio](https://lmstudio.ai/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D), or open the Program tab in the right sidebar, click Install > Edit mcp.json and add the entry below. LM Studio opens your browser to sign in the first time it connects.
+
+```json
+{
+  "mcpServers": {
+    "spheron": {
+      "url": "https://connect.spheron.ai/mcp"
+    }
+  }
+}
 ```
 
 **Cline**: open the MCP Servers panel, choose Configure MCP Servers and add this entry to `cline_mcp_settings.json`:
