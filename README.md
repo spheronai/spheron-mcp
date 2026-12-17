@@ -73,10 +73,21 @@ codex mcp add spheron --url https://connect.spheron.ai/mcp
 codex mcp login spheron
 ```
 
-**Gemini CLI**: install the Spheron extension from this repository, then sign in when Gemini CLI first uses it:
+**Gemini CLI**: install the Spheron extension from this repository:
 
 ```bash
 gemini extensions install https://github.com/spheronai/spheron-mcp
+```
+
+Then start Gemini CLI and run `/mcp auth spheron` to sign in.
+
+**Hermes Agent**: add this entry to `~/.hermes/config.yaml`, then run `hermes mcp login spheron` and start a new session (or run `/reload-mcp`):
+
+```yaml
+mcp_servers:
+  spheron:
+    url: "https://connect.spheron.ai/mcp"
+    auth: oauth
 ```
 
 **LM Studio** (0.3.17 or later): [Add to LM Studio](https://lmstudio.ai/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D), or open the Program tab in the right sidebar, click Install > Edit mcp.json and add the entry below. LM Studio opens your browser to sign in the first time it connects.
@@ -109,10 +120,13 @@ gemini extensions install https://github.com/spheronai/spheron-mcp
 ## What the assistant can do
 
 - **Find capacity**: search GPU offers and CPU nodes by GPU model, count, price and region.
+- **Launch ready-to-use apps**: deploy an instance with a one-click app, such as Jupyter Lab or a Blender render node, and get its addresses.
 - **Manage instances**: launch, stop, start, restart, rename and terminate GPU VMs and CPU nodes, and set timers that stop or terminate them on their own.
+- **Run GPU clusters**: find multi-node GPU cluster offers, create a cluster with one of your SSH keys, read each node's status and SSH command, and destroy it. Some providers also support stopping, starting and spot clusters.
 - **Work on the machine**: with the [Agent GPU Sandbox](https://www.spheron.network/features/agent-gpu-sandbox/), run commands, long training jobs and benchmarks on the GPU VM it deployed, and read and write files there.
 - **Diagnose problems**: ask why an instance is stuck or failed, or how busy its GPUs are.
 - **Storage and access**: create, resize, attach, detach and delete volumes, add or delete SSH keys, and set instance firewalls.
+- **Saved images**: save an instance as an image, check its storage price, deploy new instances from it and delete it.
 - **Account**: check balance, usage and transactions, create a team and answer team invitations.
 
 Example requests:
@@ -122,13 +136,15 @@ Find the cheapest H100 with at least 2 GPUs in Europe and deploy it with my lapt
 Why is my instance "train-run-3" still deploying?
 Stop every instance I am not using and tell me what it saves per hour.
 Set my training instance to stop once its GPUs have been idle for 30 minutes.
+Find a 2-node H100 cluster, tell me the hourly total, and create it with my laptop SSH key.
 ```
 
 ## Safeguards
 
-- **Spend limit per connection**: when you connect, you choose how much the instances launched through that connection may cost per hour, all running at once. A launch or start that would go over it is refused. Only you can change it, in Settings > AI connections.
+- **Spend limit per connection**: when you connect, you choose how much the instances launched through that connection may cost per hour, all running at once. A GPU cluster counts every node. A launch or start that would go over it is refused. Only you can change it, in Settings > AI connections.
 - **Total budget per connection**: optionally cap what a connection can spend over time. Instances are stopped (disk kept) when the budget is reached, after an email warning.
-- **What a connection cannot do**: add funds or change your payment card, see or create API keys, invite or remove team members, raise its own limits, or reach any admin function.
+- **Maximum run time per instance**: optionally stop every instance launched or started through a connection after it has run 1 to 72 hours, with an email 10 minutes before.
+- **What a connection cannot do**: add funds or change your payment card, see or create API keys, invite or remove team members, raise its own spend limit, budget or run time limit, request a prepaid term, or reach any admin function.
 - Revoke a connection at any time in Settings > AI connections.
 
 ## Links
