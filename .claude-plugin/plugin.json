@@ -1,7 +1,7 @@
 {
   "name": "spheron",
   "displayName": "Spheron",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Deploy, check and manage Spheron GPU VMs from chat, and run commands and jobs on them with the Agent GPU Sandbox.",
   "author": {
     "name": "Spheron",

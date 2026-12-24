@@ -1,7 +1,5 @@
 # Spheron MCP server
 
-<img src="logo.png" alt="Spheron" width="96" align="right">
-
 Connect an AI assistant to your [Spheron](https://www.spheron.network/features/agent-gpu-sandbox/) account and deploy, check and manage GPU VMs by asking in chat. Spheron is a GPU cloud marketplace: H100, H200, B200, B300, A100, RTX and other GPUs from several providers, billed per hour in US dollars.
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spheronai-spheron-mcp-5a15de53/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spheronai-spheron-mcp-5a15de53)
