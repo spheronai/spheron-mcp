@@ -4,6 +4,8 @@
 
 Connect an AI assistant to your [Spheron](https://www.spheron.network/features/agent-gpu-sandbox/) account and deploy, check and manage GPU VMs by asking in chat. Spheron is a GPU cloud marketplace: H100, H200, B200, B300, A100, RTX and other GPUs from several providers, billed per hour in US dollars.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spheronai-spheron-mcp-5a15de53/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spheronai-spheron-mcp-5a15de53)
+
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=spheron&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3Quc3BoZXJvbi5haS9tY3AifQ%3D%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Spheron-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D)
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Spheron-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=spheron&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnect.spheron.ai%2Fmcp%22%7D&quality=insiders)
