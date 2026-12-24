@@ -29,6 +29,12 @@ https://connect.spheron.ai/mcp
 
 Every client uses the same URL: `https://connect.spheron.ai/mcp`. After you add it, sign in to Spheron in the browser window that opens and choose a spend limit for the connection.
 
+**One-line setup for coding agents** (Claude Code, Codex, Cursor): paste this into the agent. It installs the [Spheron CLI](https://docs.spheron.network/spheron-cli), signs you in through your browser and adds the Spheron tools for you.
+
+```
+Set up Spheron for me: fetch and follow https://app.spheron.ai/SKILL.md
+```
+
 **Claude** (web, desktop and mobile): Settings > Connectors > Add custom connector. Paste the URL and leave the client ID and secret empty.
 
 **Claude Code**: install the Spheron plugin from this repository. In a Claude Code session (2.1.275 or later):
@@ -42,6 +48,8 @@ Or add the server on its own:
 ```bash
 claude mcp add --transport http spheron https://connect.spheron.ai/mcp
 ```
+
+Either way, run `/mcp`, choose `spheron` and sign in.
 
 **ChatGPT** (Plus or higher): open Plugins, click Add > Add custom MCP server, paste the URL and choose OAuth.
 
@@ -122,7 +130,7 @@ mcp_servers:
 - **Find capacity**: search GPU offers and CPU nodes by GPU model, count, price and region.
 - **Launch ready-to-use apps**: deploy an instance with a one-click app, such as Jupyter Lab or a Blender render node, and get its addresses.
 - **Manage instances**: launch, stop, start, restart, rename and terminate GPU VMs and CPU nodes, and set timers that stop or terminate them on their own.
-- **Run GPU clusters**: find multi-node GPU cluster offers, create a cluster with one of your SSH keys, read each node's status and SSH command, and destroy it. Some providers also support stopping, starting and spot clusters.
+- **Run GPU clusters**: find multi-node GPU cluster offers, create a cluster with one of your SSH keys, read each node's status and SSH command, and destroy it. Spheron ES clusters can also be stopped, started and have missing nodes replaced, and spot clusters run on Spheron ES and the Spheron AI provider.
 - **Work on the machine**: with the [Agent GPU Sandbox](https://www.spheron.network/features/agent-gpu-sandbox/), run commands, long training jobs and benchmarks on the GPU VM it deployed, and read and write files there.
 - **Diagnose problems**: ask why an instance is stuck or failed, or how busy its GPUs are.
 - **Storage and access**: create, resize, attach, detach and delete volumes, add or delete SSH keys, and set instance firewalls.
@@ -150,6 +158,7 @@ Find a 2-node H100 cluster, tell me the hourly total, and create it with my lapt
 ## Links
 
 - Docs: [docs.spheron.network/ai-connections](https://docs.spheron.network/ai-connections)
+- Spheron CLI: [docs.spheron.network/spheron-cli](https://docs.spheron.network/spheron-cli)
 - Agent GPU Sandbox: [spheron.network/features/agent-gpu-sandbox](https://www.spheron.network/features/agent-gpu-sandbox/)
 - Sandbox SDKs: [`spheron-sandbox`](https://pypi.org/project/spheron-sandbox/) on PyPI, [`@spheron/sandbox`](https://www.npmjs.com/package/@spheron/sandbox) on npm
 - Support: info@spheron.network
